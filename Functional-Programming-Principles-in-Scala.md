@@ -43,3 +43,8 @@ constOne(loop, 1 + 2) //infinite loop
 `  
 Both parameters are reduce by value, so the function enters in an infinite loop  
 
+## Value definitions
+We have seen that the function parameters can be passed by value or passed by name.
+
+### `def`
+The def form is "by-name", its right hand side is evaluated on each use.

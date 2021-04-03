@@ -56,7 +56,7 @@ The `val` form is "by-value", the right-hand side of a `val` definition is evalu
 # Recursive Functions
 
 sqrtIter is recursive because it calls itself. This type of function needs an *explicit* return type, for non-recursive the return type is optional.  
-`
+```scala
 def sqrtIter(guess: Double, x: Double): Double =  
     if (isGoodEnough(guess, x)) guess  
     else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double  

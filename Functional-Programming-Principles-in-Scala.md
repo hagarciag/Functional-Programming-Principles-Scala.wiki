@@ -61,6 +61,8 @@ def sqrtIter(guess: Double, x: Double): Double =
     if (isGoodEnough(guess, x)) guess
     else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double
 `  
+
+
 `
 def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double
 `  

@@ -31,13 +31,15 @@ Example:
 `
 def constOne(x: Int, y: => Int) = 1
 `  
+
 Scala returns 1:  
 `  
 constOne(1 + 2, loop) //1
-`
-First parameter is called by value and the second by name, so the function runs without problem
+`  
+First parameter is called by value and the second by name, so the function runs without problem  
+
 `  
 constOne(loop, 1 + 2) //infinite loop
 `  
-Both parameters are reduce by value, so the function enters in an infinite loop
+Both parameters are reduce by value, so the function enters in an infinite loop  
 

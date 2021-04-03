@@ -1,7 +1,7 @@
 # Evaluation Strategies and Termination
 
 ## The substitution model
-This scheme of expression evaluation is called the substitution model. The idea underlying this model is that all evaluation does is reduce an expression to a value. It can be applied to all expressions, as long as the have no side effects. The substitution model is formalized in the lambda-calculus, which gives a foundation for functional programming. Does every expression reduce to a value (in a finite number of steps)?
+This scheme of expression evaluation is called the substitution model. The idea underlying this model is that all evaluation does is reduce an expression to a value. It can be applied to all expressions, as long as the have no side effects. The substitution model is formalized in the lambda-calculus, which gives a foundation for functional programming. Does every expression reduce to a value (in a finite number of steps)?  
 No. Here is a counter-example:  
 def loop: int = loop  
   
@@ -15,7 +15,6 @@ Let's use these functions to explain both concepts:
   def loop: Int = loop                            //> loop: => Int
 `  
 
-##
 
 ### call-by-name
 It does not evaluate loop  
@@ -54,17 +53,18 @@ The `def` form is "by-name", its right hand side is evaluated on each use.
 ### `val`
 The `val` form is "by-value", the right-hand side of a `val` definition is evaluated at the point of the definition itself. Afterwards, the name refers to the value.
 
-## recursive functions
+# Recursive Functions
 
 sqrtIter is recursive because it calls itself. This type of function needs an *explicit* return type, for non-recursive the return type is optional.  
-
 `
 def sqrtIter(guess: Double, x: Double): Double =
     if (isGoodEnough(guess, x)) guess
     else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double
-
+`  
+`
 def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double
 `  
 
 sqrt(2)  
 
+## Blocks

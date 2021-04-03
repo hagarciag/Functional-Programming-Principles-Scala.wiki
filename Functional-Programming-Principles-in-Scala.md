@@ -112,3 +112,25 @@ sqrt(2)
   }                                               //> sqrt: (x: Double)Double
 
 ```
+
+## Tail Recursion
+*Implementation Consideration:* If a function calls itself as its last action, the function' stack frame can be reused. This is called tail recursion.
+=>Tail recursive functions are iterative processes.
+In general, if the last action of a function consists of calling  a function (which may be the same), one stack frame would be sufficient for both functions. Such calls are called tail-calls.
+A function has around 2000 stacks. if the execution goes beyond that a stack overflow occurs.
+
+```Scala
+  def factorial(n: Int): Int =
+    if (n == 0) 1 else n * factorial(n - 1)       //> factorial: (n: Int)Int
+
+
+  //Tail recursive version of factorial
+  def factorial(n: Int): Int = {
+    def loop(acc: Int, n: Int): Int =
+      if (n == 0) acc
+      else loop(acc * n, n - 1)
+    loop(1, n)
+  }                                               //> factorial: (n: Int)Int
+  factorial(4) 
+```  
+

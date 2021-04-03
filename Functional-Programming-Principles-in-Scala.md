@@ -67,6 +67,9 @@ def sqrtIter(guess: Double, x: Double): Double =
 def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double  
 `  
 
+
+
+
 sqrt(2)  
 
 ## Blocks

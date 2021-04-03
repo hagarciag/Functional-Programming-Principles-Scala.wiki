@@ -7,6 +7,6 @@
 
 [[val|Functional-Programming-Principles-in-Scala-_-Week-1#val]]
 
-[[val|Functional-Programming-Principles-in-Scala-_-Week-1#blocks]]
+[[Blocks|Functional-Programming-Principles-in-Scala-_-Week-1#blocks]]
 
-[[val|Functional-Programming-Principles-in-Scala-_-Week-1#tail-recursion]]
+[[Tail recursion|Functional-Programming-Principles-in-Scala-_-Week-1#tail-recursion]]

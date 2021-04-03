@@ -9,4 +9,8 @@ There are 2 types of substitution model: call-by-name (CBN) and call-by-value (C
 
 If CBV evaluation of an expression terminates, then CBN evaluation of that terminates too. The other way is not true
 
+`
+  def first(x: Int, y: Int) = x                   //> first: (x: Int, y: Int)Int
+`
+
 ### call-by-name

@@ -70,3 +70,14 @@ def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double
 sqrt(2)  
 
 ## Blocks
+
+
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+ 
+```python
+s = "Python syntax highlighting"
+print s
+```

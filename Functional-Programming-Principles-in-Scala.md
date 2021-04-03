@@ -78,9 +78,8 @@ sqrt(2)
 ## Blocks
 
 ```Scala
-  def sqrt1(x: Double) = {
+  def sqrt(x: Double) = {
 
-    //sqrtIter is recursive because ti calls itself. This type of function needs an explicit return type, for non-recursive the return type is optiona
     def sqrtIter(guess: Double, x: Double): Double =
       if (isGoodEnough(guess, x)) guess
       else (sqrtIter(improve(guess, x), x))
@@ -93,13 +92,11 @@ sqrt(2)
 
     sqrtIter(1.0, x)
 
-  }                                               //> sqrt1: (x: Double)Double
+  }                                               //> sqrt: (x: Double)Double
 
   //We can eliminate redundant parameter x
+  def sqrt(x: Double) = {
 
-  def sqrt2(x: Double) = {
-
-    //sqrtIter is recursive because ti calls itself. This type of function needs an explicit return type, for non-recursive the return type is optiona
     def sqrtIter(guess: Double): Double =
       if (isGoodEnough(guess)) guess
       else (sqrtIter(improve(guess)))
@@ -112,6 +109,6 @@ sqrt(2)
 
     sqrtIter(1.0)
 
-  }                                               //> sqrt2: (x: Double)Double
+  }                                               //> sqrt: (x: Double)Double
 
 ```

@@ -30,8 +30,8 @@ Scala normally uses call-by-value, but if the type of a function parameters star
 Example:  
 `
 def constOne(x: Int, y: => Int) = 1
-`
-Scala returns 1:
+`  
+Scala returns 1:  
 `  
 constOne(1 + 2, loop) //1
 `

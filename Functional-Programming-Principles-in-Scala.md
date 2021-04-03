@@ -15,6 +15,8 @@ Let's use these functions to explain both concepts:
   def loop: Int = loop                            //> loop: => Int
 `  
 
+##
+
 ### call-by-name
 It does not evaluate loop  
 `
@@ -47,4 +49,21 @@ Both parameters are reduce by value, so the function enters in an infinite loop
 We have seen that the function parameters can be passed by value or passed by name.
 
 ### `def`
-The def form is "by-name", its right hand side is evaluated on each use.
+The `def` form is "by-name", its right hand side is evaluated on each use.
+
+### `val`
+The `val` form is "by-value", the right-hand side of a `val` definition is evaluated at the point of the definition itself. Afterwards, the name refers to the value.
+
+## recursive functions
+
+sqrtIter is recursive because it calls itself. This type of function needs an *explicit* return type, for non-recursive the return type is optional.  
+
+`def sqrtIter(guess: Double, x: Double): Double =
+    if (isGoodEnough(guess, x)) guess
+    else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double
+
+def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double
+`  
+
+sqrt(2)  
+

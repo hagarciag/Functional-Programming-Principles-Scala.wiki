@@ -11,8 +11,8 @@ If CBV evaluation of an expression terminates, then CBN evaluation of that termi
 
 Let's use these functions to explain both concepts:  
 `
-  def first(x: Int, y: Int) = x                   //> first: (x: Int, y: Int)Int
-  def loop: Int = loop                            //> loop: => Int
+  def first(x: Int, y: Int) = x                   //> first: (x: Int, y: Int)Int  
+  def loop: Int = loop                            //> loop: => Int  
 `  
 
 
@@ -57,14 +57,14 @@ The `val` form is "by-value", the right-hand side of a `val` definition is evalu
 
 sqrtIter is recursive because it calls itself. This type of function needs an *explicit* return type, for non-recursive the return type is optional.  
 `
-def sqrtIter(guess: Double, x: Double): Double =
-    if (isGoodEnough(guess, x)) guess
-    else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double
+def sqrtIter(guess: Double, x: Double): Double =  
+    if (isGoodEnough(guess, x)) guess  
+    else (sqrtIter(improve(guess, x), x))         //> sqrtIter: (guess: Double, x: Double)Double  
 `  
 
 
 `
-def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double
+def sqrt(x: Double) = sqrtIter(1.0, x)          //> sqrt: (x: Double)Double  
 `  
 
 sqrt(2)  

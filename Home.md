@@ -1,1 +1,1 @@
-[[my internal link|internal-ref]]
+[[Functional Programming Principles Scala|Functional-Programming-Principles-Scala]]

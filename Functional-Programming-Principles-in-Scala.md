@@ -7,10 +7,36 @@ def loop: int = loop
   
 There are 2 types of substitution model: call-by-name (CBN) and call-by-value (CBV).
 
-If CBV evaluation of an expression terminates, then CBN evaluation of that terminates too. The other way is not true
+If CBV evaluation of an expression terminates, then CBN evaluation of that terminates too. The other way is not true.
 
+Let's use thise functions to explain both concepts:
 `
   def first(x: Int, y: Int) = x                   //> first: (x: Int, y: Int)Int
+  def loop: Int = loop                            //> loop: => Int
 `
 
 ### call-by-name
+It does not evaluate loop
+`
+first(1, loop)
+`
+### call-by-value
+It evaluates loop
+`
+first(1, loop) -- It does not finish never
+`
+Scala normally uses call-by-value, but if the type of a function parameters stars with => it uses call-by-name
+
+Example:
+def constOne(x: Int, y: => Int) = 1
+
+Scala returns 1:
+`
+constOne(1 + 2, loop) //1
+`
+First parameter is called by value and the second by name, so the function runs without problem
+`
+constOne(loop, 1 + 2) //infinite loop
+`
+Both parameters are reduce by value, so the function enters in an infinite loop
+
